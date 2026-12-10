@@ -1,0 +1,2455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nevedhaa P | Biomedical Engineering & Research</title>
+
+    <meta name="description" content="Academic and research portfolio of Nevedhaa P, specialising in Biomedical Engineering, Medical Electronics, Medical Device Design and Healthcare Innovation.">
+
+    <meta name="theme-color" content="#f5f8fa">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        /* ========================================
+           GLOBAL CONFIGURATION
+        ======================================== */
+
+        :root {
+            --primary: #087f8c;
+            --primary-light: #e5f5f5;
+            --secondary: #102b3f;
+            --background: #f5f8fa;
+            --white: #ffffff;
+            --text: #102b3f;
+            --muted: #64748b;
+            --border: #e0e8ed;
+
+            --section-title-size: 24px;
+            --card-title-size: 20px;
+
+            --radius: 24px;
+            --shadow: 0 15px 50px rgba(16,43,63,.06);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 20px;
+        }
+
+        body {
+            font-family: "Bricolage Grotesque", sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button {
+            font: inherit;
+            cursor: pointer;
+        }
+
+        .container {
+            width: min(1180px, 90%);
+            margin: auto;
+        }
+
+        section {
+            padding: 30px 0;
+        }
+
+        .white-section {
+            background: var(--white);
+        }
+
+        .eyebrow {
+            display: inline-block;
+            color: var(--primary);
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        /* ========================================
+           SECTION TITLES
+        ======================================== */
+
+        .section-heading {
+            max-width: 700px;
+            margin-bottom: 10px;
+        }
+
+        .section-heading h2 {
+            font-size: var(--section-title-size);
+            font-weight: 800;
+            line-height: 1.3;
+            letter-spacing: -.5px;
+            margin-bottom: 12px;
+        }
+
+        .section-heading p {
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        /* ========================================
+           NAVIGATION
+        ======================================== */
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255,255,255,.92);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        nav {
+            min-height: 78px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 21px;
+            font-weight: 800;
+        }
+
+        .brand-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 13px;
+            display: grid;
+            place-items: center;
+            background: var(--secondary);
+            color: white;
+            font-size: 16px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--muted);
+            transition: .2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-links .nav-contact {
+            background: var(--secondary);
+            color: white;
+            padding: 11px 20px;
+            border-radius: 10px;
+        }
+
+        .menu-toggle {
+            display: none;
+            background: transparent;
+            border: none;
+            color: var(--text);
+        }
+
+        /* ========================================
+           BUTTONS
+        ======================================== */
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 14px 24px;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 14px;
+            transition: .25s;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+        }
+
+        .btn-outline {
+            background: white;
+            border: 1px solid var(--border);
+        }
+
+        .btn svg {
+            width: 18px;
+            height: 18px;
+        }
+
+        /* ========================================
+           HERO SECTION
+        ======================================== */
+
+        .hero {
+            position: relative;
+            overflow: hidden;
+            padding: 30px 0 75px;
+            background:
+                radial-gradient(
+                    ellipse at 90% 10%,
+                    #d9f2f1,
+                    transparent 45%
+                ),
+                var(--background);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.3fr 1fr;
+            align-items: center;
+            gap: 70px;
+        }
+
+        .hero-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 50px;
+            padding: 8px 15px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 25px;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background: #0e9c83;
+            border-radius: 50%;
+            box-shadow: 0 0 0 4px #dff5ef;
+        }
+
+        .hero h1 {
+            font-size: clamp(55px, 7vw, 96px);
+            font-weight: 800;
+            letter-spacing: -4px;
+            line-height: 1;
+            margin-bottom: 22px;
+        }
+
+        .hero h1 span {
+            color: var(--primary);
+        }
+
+        .hero-role {
+            font-size: clamp(20px, 3vw, 27px);
+            font-weight: 600;
+            line-height: 1.4;
+            margin-bottom: 20px;
+        }
+
+        .hero-description {
+            color: var(--muted);
+            max-width: 590px;
+            font-size: 17px;
+            margin-bottom: 30px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 12px;
+            margin-top: 28px;
+        }
+
+        .social-links a {
+            width: 43px;
+            height: 43px;
+            display: grid;
+            place-items: center;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            transition: .25s;
+        }
+
+        .social-links a:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        .social-links svg {
+            width: 19px;
+        }
+
+        /* ========================================
+           PROFILE CARD
+        ======================================== */
+
+        .profile-card {
+            background: var(--secondary);
+            color: white;
+            border-radius: 32px;
+            padding: 32px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 25px 60px rgba(16,43,63,.18);
+        }
+
+        .profile-card::before {
+            content: "";
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: rgba(45,212,191,.12);
+            top: -150px;
+            right: -100px;
+        }
+
+        .profile-visual {
+            position: relative;
+            height: 240px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 20px;
+            overflow: hidden;
+            background-image:
+                linear-gradient(
+                    rgba(255,255,255,.05) 1px,
+                    transparent 1px
+                ),
+                linear-gradient(
+                    90deg,
+                    rgba(255,255,255,.05) 1px,
+                    transparent 1px
+                );
+            background-size: 25px 25px;
+        }
+
+        .profile-initials {
+            width: 135px;
+            height: 135px;
+            border-radius: 50%;
+            background: linear-gradient(
+                145deg,
+                #087f8c,
+                #40bdb4
+            );
+            display: grid;
+            place-items: center;
+            font-size: 52px;
+            font-weight: 800;
+            border: 6px solid rgba(255,255,255,.12);
+            z-index: 2;
+        }
+
+        .profile-photo {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid rgba(255,255,255,.15);
+            z-index: 2;
+        }
+
+        .ecg {
+            position: absolute;
+            width: 100%;
+            bottom: 20px;
+            opacity: .7;
+        }
+
+        .ecg path {
+            fill: none;
+            stroke: #5eead4;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            stroke-dasharray: 650;
+            animation: heartbeat 4s linear infinite;
+        }
+
+        @keyframes heartbeat {
+            from {
+                stroke-dashoffset: 650;
+            }
+
+            to {
+                stroke-dashoffset: -650;
+            }
+        }
+
+        .profile-info {
+            position: relative;
+            padding-top: 20px;
+        }
+
+        .profile-info h3 {
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+
+        .profile-info p {
+            color: #a9c3ce;
+            font-size: 14px;
+        }
+
+        .profile-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 20px;
+        }
+
+        .profile-tags span {
+            padding: 6px 12px;
+            border: 1px solid rgba(255,255,255,.15);
+            border-radius: 8px;
+            color: #c7e6e8;
+            font-size: 11px;
+        }
+
+        /* ========================================
+           STATISTICS
+        ======================================== */
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            margin-top: 65px;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+        }
+
+        .stat {
+            padding: 25px 20px;
+            text-align: center;
+        }
+
+        .stat:not(:last-child) {
+            border-right: 1px solid var(--border);
+        }
+
+        .stat h3 {
+            color: var(--primary);
+            font-size: 38px;
+            line-height: 1.2;
+            font-weight: 800;
+        }
+
+        .stat p {
+            font-size: 13px;
+            color: var(--muted);
+            margin-top: 7px;
+        }
+
+        /* ========================================
+           GENERAL CARDS
+        ======================================== */
+
+        .grid-2,
+        .grid-3 {
+            display: grid;
+            gap: 22px;
+        }
+
+        .grid-2 {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .grid-3 {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        .card {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 28px;
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+            border-color: #9acccc;
+        }
+
+        .icon-box {
+            width: 52px;
+            height: 52px;
+            border-radius: 15px;
+            display: grid;
+            place-items: center;
+            background: var(--primary-light);
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            font-size: var(--card-title-size);
+            line-height: 1.4;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        /* ========================================
+           ABOUT SECTION
+        ======================================== */
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 65px;
+            align-items: start;
+        }
+
+        .about-text p {
+            color: var(--muted);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+
+        .interest-list {
+            display: grid;
+            gap: 12px;
+        }
+
+        .interest-item {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 16px;
+            background: var(--background);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .interest-item svg {
+            color: var(--primary);
+            width: 22px;
+            flex-shrink: 0;
+        }
+
+        /* ========================================
+           EDUCATION
+        ======================================== */
+
+        .education-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .education-card {
+            position: relative;
+        }
+
+        .date {
+            display: inline-block;
+            color: var(--primary);
+            background: var(--primary-light);
+            border-radius: 7px;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 5px 11px;
+            margin-bottom: 15px;
+        }
+
+        .education-card .degree {
+            color: var(--primary);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .education-score {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+        }
+
+        .education-score strong {
+            font-size: 29px;
+            color: var(--primary);
+        }
+
+        .education-score span {
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        /* ========================================
+           RESEARCH PROJECTS
+        ======================================== */
+
+        .project-card {
+            padding: 0;
+            overflow: hidden;
+        }
+
+        .project-visual {
+            height: 190px;
+            background: linear-gradient(
+                135deg,
+                #102b3f,
+                #176b78
+            );
+            display: grid;
+            place-items: center;
+            position: relative;
+            overflow: hidden;
+            color: #9af2e6;
+        }
+
+        .project-visual::before,
+        .project-visual::after {
+            content: "";
+            width: 220px;
+            height: 220px;
+            position: absolute;
+            border: 1px solid rgba(255,255,255,.12);
+            border-radius: 50%;
+        }
+
+        .project-visual::after {
+            width: 150px;
+            height: 150px;
+        }
+
+        .project-visual svg {
+            width: 65px;
+            height: 65px;
+            stroke-width: 1.2;
+        }
+
+        .project-number {
+            position: absolute;
+            top: 18px;
+            left: 20px;
+            color: #d1e8ec;
+            font-size: 12px;
+            letter-spacing: 2px;
+        }
+
+        .project-body {
+            padding: 28px;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+            margin-top: 20px;
+        }
+
+        .tag {
+            background: var(--primary-light);
+            color: var(--primary);
+            padding: 5px 10px;
+            border-radius: 6px;
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        /* ========================================
+           PUBLICATIONS
+        ======================================== */
+
+        .dark-section {
+            background: var(--secondary);
+            color: white;
+        }
+
+        .dark-section .eyebrow {
+            color: #5eead4;
+        }
+
+        .dark-section .section-heading p {
+            color: #a9c3ce;
+        }
+
+        .publication-list {
+            display: grid;
+            gap: 16px;
+        }
+
+        .publication {
+            display: flex;
+            align-items: flex-start;
+            gap: 22px;
+            padding: 28px;
+            border: 1px solid rgba(255,255,255,.12);
+            background: rgba(255,255,255,.045);
+            border-radius: 18px;
+        }
+
+        .publication .icon-box {
+            flex-shrink: 0;
+            background: rgba(94,234,212,.1);
+            color: #5eead4;
+            margin: 0;
+        }
+
+        .publication-content {
+            flex: 1;
+        }
+
+        .publication h3 {
+            font-size: 19px;
+            line-height: 1.5;
+            margin-bottom: 8px;
+        }
+
+        .publication p {
+            color: #a9c3ce;
+            font-size: 14px;
+        }
+
+        .publication-status {
+            display: inline-block;
+            margin-top: 13px;
+            padding: 5px 11px;
+            font-size: 11px;
+            border-radius: 6px;
+            font-weight: 700;
+        }
+
+        .published {
+            background: #d1fae5;
+            color: #065f46;
+        }
+
+        .pending {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        /* ========================================
+           TECHNICAL SKILLS
+        ======================================== */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .skill-card {
+            text-align: center;
+        }
+
+        .skill-card .icon-box {
+            margin: 0 auto 20px;
+            width: 65px;
+            height: 65px;
+        }
+
+        .skill-card h3 {
+            margin-bottom: 5px;
+        }
+
+        /* ========================================
+           ACHIEVEMENTS
+        ======================================== */
+
+        .achievement-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 18px;
+        }
+
+        .achievement-card .icon-box {
+            flex-shrink: 0;
+            margin: 0;
+            background: #fff4df;
+            color: #b7791f;
+        }
+
+        .achievement-card h3 {
+            font-size: 18px;
+            margin-bottom: 6px;
+        }
+
+        .achievement-year {
+            font-size: 12px;
+            color: var(--primary);
+            font-weight: 700;
+            display: block;
+            margin-bottom: 7px;
+        }
+
+        /* ========================================
+           DETAIL LISTS
+        ======================================== */
+
+        .detail-list {
+            list-style: none;
+            display: grid;
+            gap: 0;
+        }
+
+        .detail-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 13px;
+            padding: 16px 0;
+            border-bottom: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .detail-list li:last-child {
+            border-bottom: none;
+        }
+
+        .detail-list svg {
+            width: 18px;
+            flex-shrink: 0;
+            color: var(--primary);
+            margin-top: 3px;
+        }
+
+        /* ========================================
+           CONTACT SECTION
+        ======================================== */
+
+        .contact-box {
+            border-radius: 32px;
+            background: linear-gradient(
+                135deg,
+                #102b3f,
+                #087f8c
+            );
+            color: white;
+            padding: 65px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .contact-box .eyebrow {
+            color: #a5f3fc;
+        }
+
+        .contact-box h2 {
+            font-size: var(--section-title-size);
+            font-weight: 800;
+            line-height: 1.3;
+            margin-bottom: 20px;
+            letter-spacing: -.5px;
+        }
+
+        .contact-box p {
+            color: #d0e8ec;
+        }
+
+        .contact-links {
+            display: grid;
+            gap: 13px;
+        }
+
+        .contact-link {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 18px;
+            background: rgba(255,255,255,.09);
+            border: 1px solid rgba(255,255,255,.14);
+            border-radius: 14px;
+            transition: .2s;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-link:hover {
+            background: rgba(255,255,255,.17);
+        }
+
+        .contact-link svg {
+            flex-shrink: 0;
+        }
+
+        .contact-link small {
+            display: block;
+            color: #b9dce1;
+            font-size: 11px;
+        }
+
+        .contact-link strong {
+            font-size: 14px;
+        }
+
+        /* ========================================
+           FOOTER
+        ======================================== */
+
+        footer {
+            padding: 30px 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .back-top {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* ========================================
+           SCROLL ANIMATIONS
+        ======================================== */
+
+        .js .reveal {
+            opacity: 0;
+            transform: translateY(25px);
+            transition:
+                opacity .7s ease,
+                transform .7s ease;
+        }
+
+        .js .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ========================================
+           TABLET RESPONSIVE
+        ======================================== */
+
+        @media (max-width: 1000px) {
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 78px;
+                left: 0;
+                right: 0;
+                background: white;
+                padding: 25px 5%;
+                border-bottom: 1px solid var(--border);
+                box-shadow: var(--shadow);
+            }
+
+            .nav-links.open {
+                display: flex;
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .nav-links a {
+                display: block;
+            }
+
+            .hero-grid {
+                gap: 35px;
+            }
+
+            .grid-3 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .contact-box {
+                padding: 40px;
+            }
+        }
+
+        /* ========================================
+           MOBILE RESPONSIVE
+        ======================================== */
+
+        @media (max-width: 700px) {
+
+            section {
+                padding: 65px 0;
+            }
+
+            .hero {
+                padding: 60px 0 45px;
+            }
+
+            .hero-grid,
+            .about-grid,
+            .grid-2,
+            .grid-3,
+            .education-grid,
+            .contact-box {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-grid {
+                gap: 35px;
+            }
+
+            .hero h1 {
+                letter-spacing: -2.5px;
+            }
+
+            .hero-description {
+                font-size: 15px;
+            }
+
+            .section-heading {
+                margin-bottom: 25px;
+            }
+
+            .section-heading h2 {
+                font-size: var(--section-title-size);
+            }
+
+            .stats-grid,
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .stats-grid {
+                margin-top: 30px;
+            }
+
+            .stat:nth-child(2) {
+                border-right: none;
+            }
+
+            .stat:nth-child(-n+2) {
+                border-bottom: 1px solid var(--border);
+            }
+
+            .stat h3 {
+                font-size: 32px;
+            }
+
+            .profile-card {
+                padding: 24px;
+            }
+
+            .about-grid {
+                gap: 25px;
+            }
+
+            .card {
+                padding: 22px;
+            }
+
+            .project-card {
+                padding: 0;
+            }
+
+            .project-body {
+                padding: 22px;
+            }
+
+            .publication {
+                flex-direction: column;
+                padding: 22px;
+            }
+
+            .contact-box {
+                padding: 28px;
+                gap: 30px;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                animation: none !important;
+                transition: none !important;
+            }
+
+            .js .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+
+
+        /* Requested layout updates */
+        .profile-card {
+            background: transparent;
+            box-shadow: none;
+        }
+        .profile-card::before {
+            content: none;
+        }
+        .profile-photo {
+            display: block;
+            width: 100%;
+            height: auto;
+            border: none;
+            border-radius: 20px;
+            object-fit: contain;
+        }
+        #about {
+            text-align: center;
+        }
+        #about .section-heading {
+            margin-left: auto;
+            margin-right: auto;
+        }
+        #about .about-text {
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        #research-interests .interest-list {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+        .projects-grid {
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+        .publication-list {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+        @media (max-width: 1000px) {
+            .projects-grid,
+            .publication-list,
+            #research-interests .interest-list {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+        @media (max-width: 700px) {
+            .projects-grid,
+            .publication-list,
+            #research-interests .interest-list {
+                grid-template-columns: 1fr;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- ========================================
+         NAVIGATION
+    ========================================= -->
+
+    <header>
+        <nav class="container">
+
+            <a href="#home" class="brand">
+                <span class="brand-icon">NP.</span>
+                Nevedhaa P
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="navLinks"
+            >
+                <i data-lucide="menu"></i>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#research">Research</a></li>
+                <li><a href="#publications">Publications</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+
+                <li>
+                    <a href="#contact" class="nav-contact">
+                        Get in Touch
+                    </a>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ========================================
+             HERO SECTION
+        ========================================= -->
+
+        <section class="hero" id="home">
+            <div class="container">
+
+                <div class="hero-grid">
+
+                    <div>
+
+                        <h1>
+                            Nevedhaa <span>P.</span>
+                        </h1>
+
+                        <h2 class="hero-role">
+                            Biomedical Engineer.<br>
+                            Medical Electronics Researcher.
+                        </h2>
+
+                        <p class="hero-description">
+                            Exploring the intersection of engineering,
+                            medicine and technology to develop innovative
+                            healthcare solutions and advance biomedical
+                            research.
+                        </p>
+
+                        <div class="hero-actions">
+
+                            <a href="#research" class="btn btn-primary">
+                                Explore My Research
+                                <i data-lucide="arrow-up-right"></i>
+                            </a>
+
+                            <a
+                                href="Nevedhaa P - Resume.pdf"
+                                class="btn btn-outline"
+                                download
+                            >
+                                <i data-lucide="download"></i>
+                                Download CV
+                            </a>
+
+                        </div>
+
+                        
+
+                    </div>
+
+                    <div class="profile-card">
+                        <img src="portfolio.jpeg" alt="Nevedhaa P" class="profile-photo">
+                    </div>
+
+                </div>
+
+                
+
+            </div>
+        </section>
+
+        <!-- ========================================
+             ABOUT SECTION
+        ========================================= -->
+
+        <section id="about" class="white-section">
+            <div class="container reveal">
+
+                <div class="section-heading">
+
+                    <span class="eyebrow">01 / About Me</span>
+
+                    <h2>
+                        Driven by curiosity.<br>
+                        Inspired by healthcare.
+                    </h2>
+
+                </div>
+
+                <div class="about-text">
+
+                        <p>
+                            I am Nevedhaa P, with an academic background in Biomedical Engineering and Medical Electronics, currently
+                            pursuing Ph.D. in the Department of Biomedical Engineering at the Indian Institute of Technology (IIT) - Hyderabad.
+                            I hold an M.E. in Medical Electronics from Sri Sivasubramaniya Nadar College of Engineering, Chennai and B.Tech. in Biomedical
+                            Engineering from Sri Manakula Vinayagar Engineering College, Puducherry.  
+                        </p>
+
+                        <p>
+                            My research interest focuses on
+                        </p>
+
+                        <a href="#contact" class="btn btn-primary">
+                            Connect With Me
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+
+                    </div>
+
+            </div>
+        </section>
+
+        <!-- RESEARCH INTERESTS -->
+        <section id="research-interests" class="white-section">
+            <div class="container reveal">
+                <div class="section-heading">
+                    <span class="eyebrow">02 / Research Interests</span>
+                    <h2>Research Interests</h2>
+                </div>
+                <div class="interest-list">
+
+                            <div class="interest-item">
+                                <i data-lucide="activity"></i>
+                                Biomedical Instrumentation
+                            </div>
+
+                            <div class="interest-item">
+                                <i data-lucide="audio-waveform"></i>
+                                Biosignal & Medical Image Processing
+                            </div>
+
+                            <div class="interest-item">
+                                <i data-lucide="bone"></i>
+                                Biomechanics
+                            </div>
+
+                            <div class="interest-item">
+                                <i data-lucide="scan"></i>
+                                Medical Imaging & Radiotherapy
+                            </div>
+
+                            <div class="interest-item">
+                                <i data-lucide="cpu"></i>
+                                Medical Device Design
+                            </div>
+
+                        </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             EDUCATION
+        ========================================= -->
+
+        <section id="education">
+            <div class="container reveal">
+
+                <div class="section-heading">
+
+                    <span class="eyebrow">03 / Education</span>
+
+                    <h2>Academic Journey</h2>
+
+                    <p>
+                        Building a strong foundation in engineering,
+                        medical sciences and research.
+                    </p>
+
+                </div>
+
+                <div class="education-grid">
+
+                    <article class="card education-card">
+
+                        <span class="date">2024 – 2026</span>
+
+
+                        <h3>M.E. Medical Electronics</h3>
+
+                        <p class="degree">
+                            Postgraduate Education
+                        </p>
+
+                        <p>
+                            Sri Sivasubramaniya Nadar College
+                            of Engineering
+                        </p>
+
+                        <div class="education-score">
+                            <strong>89%</strong>
+                            <span>Up to third semester</span>
+                        </div>
+
+                    </article>
+
+                    <article class="card education-card">
+
+                        <span class="date">2020 – 2024</span>
+
+
+                        <h3>B.Tech. Biomedical Engineering</h3>
+
+                        <p class="degree">
+                            Undergraduate Education
+                        </p>
+
+                        <p>
+                            Sri Manakula Vinayagar Engineering
+                            College, Puducherry
+                        </p>
+
+                        <div class="education-score">
+                            <strong>89%</strong>
+                            <span>Academic Score</span>
+                        </div>
+
+                    </article>
+
+                    
+
+                    
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========================================
+             RESEARCH PROJECTS
+        ========================================= -->
+
+        <section id="research" class="white-section">
+            <div class="container reveal">
+
+                <div class="section-heading">
+
+                    <span class="eyebrow">
+                        04 / Research & Innovation
+                    </span>
+
+                    <h2>Featured Research Projects</h2>
+
+                    <p>
+                        Applying engineering principles to explore
+                        solutions for healthcare challenges.
+                    </p>
+
+                </div>
+
+                <div class="grid-2 projects-grid">
+
+                    <article class="card project-card">
+
+                        <div class="project-visual">
+                            <span class="project-number">
+                                PROJECT 01
+                            </span>
+                        </div>
+
+                        <div class="project-body">
+
+                            <h3>Phototherapy Device Using LED</h3>
+
+                            <p>
+                                Development of an LED-based phototherapy
+                                device exploring specified wavelengths
+                                of light for therapeutic applications
+                                involving psoriasis, eczema and
+                                chronic wounds.
+                            </p>
+
+                            <div class="tags">
+                                <span class="tag">Phototherapy</span>
+                                <span class="tag">Medical Electronics</span>
+                                <span class="tag">Device Design</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <article class="card project-card">
+
+                        <div class="project-visual">
+
+                            <span class="project-number">
+                                PROJECT 02
+                            </span>
+
+                        </div>
+
+                        <div class="project-body">
+
+                            <h3>
+                                Life-Saving Wearable Device to
+                                Predict Myocardial Infarction
+                            </h3>
+
+                            <p>
+                                A wearable research concept combining
+                                NIR, ECG and SpO2 sensing with machine
+                                learning and IoT-based alerts to explore
+                                early detection of cardiac risk.
+                            </p>
+
+                            <div class="tags">
+                                <span class="tag">Wearable Technology</span>
+                                <span class="tag">Machine Learning</span>
+                                <span class="tag">IoT</span>
+                                <span class="tag">ECG</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <article class="card project-card">
+
+                        <div class="project-visual">
+
+                            <span class="project-number">
+                                PROJECT 03
+                            </span>
+
+                        </div>
+
+                        <div class="project-body">
+
+                            <h3>
+                                A Diagnostic System for Siddha Medicine
+                            </h3>
+
+                            <p>
+                                A biosensor and machine learning-based
+                                research system designed to analyse
+                                Vata, Pitta and Kapha pulses, exploring
+                                real-time visualisation and classification
+                                to complement traditional Siddha diagnosis.
+                            </p>
+
+                            <div class="tags">
+                                <span class="tag">Biosensors</span>
+                                <span class="tag">Machine Learning</span>
+                                <span class="tag">Diagnostic Research</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <article class="card project-card">
+
+                        <div class="project-visual">
+
+                            <span class="project-number">
+                                PROJECT 04
+                            </span>
+
+                        </div>
+
+                        <div class="project-body">
+
+                            <h3>
+                                Skin-Friendly Wearable Dry Electrode
+                                for Continuous ECG Monitoring
+                            </h3>
+
+                            <p>
+                                Development of flexible MoSe2/PVA-based
+                                dry electrodes for continuous biosignal
+                                acquisition, investigating skin
+                                compatibility and signal quality.
+                            </p>
+
+                            <div class="tags">
+                                <span class="tag">Biomaterials</span>
+                                <span class="tag">Dry Electrodes</span>
+                                <span class="tag">Biosignal Processing</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========================================
+             PUBLICATIONS
+        ========================================= -->
+
+        <section id="publications" class="dark-section">
+            <div class="container reveal">
+
+                <div class="section-heading">
+
+                    <span class="eyebrow">
+                        05 / Scholarly Contributions
+                    </span>
+
+                    <h2>Research Publications</h2>
+
+                    <p>
+                        Contributions to biomedical engineering
+                        and healthcare technology research.
+                    </p>
+
+                </div>
+
+                <div class="publication-list">
+
+                    <article class="publication">
+
+
+                        <div class="publication-content">
+
+                            <h3>
+                                Non-Invasive Phototherapy Device
+                                Using LED for Psoriasis, Eczema
+                                and Wound Healing
+                            </h3>
+
+                            <p>Springer · 2025</p>
+
+                            <span class="publication-status published">
+                                Published
+                            </span>
+
+                        </div>
+
+                    </article>
+
+                    <article class="publication">
+
+
+                        <div class="publication-content">
+
+                            <h3>
+                                Life-Saving Wearable Device to
+                                Predict Myocardial Infarction
+                            </h3>
+
+                            <p>Bentham Science Publisher</p>
+
+                            <span class="publication-status pending">
+                                Yet to Publish
+                            </span>
+
+                        </div>
+
+                    </article>
+
+                    <article class="publication">
+
+
+                        <div class="publication-content">
+
+                            <h3>
+                                Development of MoSe2/PVA Based
+                                Wearable Dry Electrodes for
+                                Continuous ECG Monitoring
+                            </h3>
+
+                            <p>ICRANN 2025</p>
+
+                            <span class="publication-status pending">
+                                Yet to Publish
+                            </span>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========================================
+             TECHNICAL SKILLS
+        ========================================= -->
+
+        <section id="skills">
+            <div class="container reveal">
+
+                <div class="section-heading">
+
+                    <span class="eyebrow">
+                        06 / Technical Expertise
+                    </span>
+
+                    <h2>Skills & Technologies</h2>
+
+                    <p>
+                        Programming and engineering tools supporting
+                        my technical and research work.
+                    </p>
+
+                </div>
+
+                <div class="skills-grid">
+
+                    <article class="card skill-card">
+
+
+                        <h3>Python</h3>
+                        <p>Programming</p>
+
+                    </article>
+
+                    <article class="card skill-card">
+
+
+                        <h3>Java</h3>
+                        <p>Programming</p>
+
+                    </article>
+
+                    <article class="card skill-card">
+
+
+                        <h3>MATLAB</h3>
+                        <p>Engineering Computing</p>
+
+                    </article>
+
+                    <article class="card skill-card">
+
+
+                        <h3>LabVIEW</h3>
+                        <p>Virtual Instrumentation</p>
+
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========================================
+             INTERNSHIPS
+        ========================================= -->
+
+        <section id="experience" class="white-section">
+            <div class="container reveal">
+
+                <div class="section-heading">
+
+                    <span class="eyebrow">
+                        07 / Practical Exposure
+                    </span>
+
+                    <h2>Internships & Clinical Experience</h2>
+
+                    <p>
+                        Bridging academic knowledge with practical
+                        healthcare and technology environments.
+                    </p>
+
+                </div>
+
+                <div class="grid-2">
+
+                    <article class="card">
+
+
+                        <span class="date">
+                            6 Months · Remote
+                        </span>
+
+                        <h3>AI & ML Virtual Internship</h3>
+
+                        <p>
+                            All India Council for Technical
+                            Education (AICTE)
+                        </p>
+
+                    </article>
+
+                    <article class="card">
+
+
+                        <span class="date">
+                            2 Weeks · Onsite
+                        </span>
+
+                        <h3>Hospital Training</h3>
+
+                        <p>East Coast Hospital</p>
+
+                    </article>
+
+                    <article class="card">
+
+
+                        <span class="date">
+                            2 Weeks · Onsite
+                        </span>
+
+                        <h3>Clinical Immersion</h3>
+
+                        <p>Clinic Nallam</p>
+
+                    </article>
+
+                    <article class="card">
+
+
+                        <span class="date">
+                            2 Weeks · Onsite
+                        </span>
+
+                        <h3>Clinical Immersion</h3>
+
+                        <p>SVMCH & RC</p>
+
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========================================
+             ACHIEVEMENTS
+        ========================================= -->
+
+        <section id="achievements">
+            <div class="container reveal">
+
+                <div class="section-heading">
+
+                    <span class="eyebrow">08 / Recognition</span>
+
+                    <h2>Honours & Achievements</h2>
+
+                    <p>
+                        Recognition through innovation competitions,
+                        technical events and healthcare research.
+                    </p>
+
+                </div>
+
+                <div class="grid-2">
+
+                    <article class="card achievement-card">
+
+
+                        <div>
+
+                            <span class="achievement-year">2025</span>
+
+                            <h3>First Prize – Healthathon 2.0</h3>
+
+                            <p>
+                                SRMIST — Skin-Friendly Wearable Dry
+                                Electrode for Continuous ECG Monitoring.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                    <article class="card achievement-card">
+
+
+                        <div>
+
+                            <span class="achievement-year">2025</span>
+
+                            <h3>Second Prize – Innovators Day</h3>
+
+                            <p>
+                                SSNCE — A Diagnostic System for
+                                Siddha Medicine.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                    <article class="card achievement-card">
+
+
+                        <div>
+
+                            <span class="achievement-year">2023</span>
+
+                            <h3>First Prize – EVENTIMA</h3>
+
+                            <p>IEI Student's Chapter.</p>
+
+                        </div>
+
+                    </article>
+
+                    <article class="card achievement-card">
+
+
+                        <div>
+
+                            <span class="achievement-year">2022</span>
+
+                            <h3>First Prize – Innovation Contest</h3>
+
+                            <p>
+                                CII Puducherry — Phototherapy
+                                Device Using LED.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                    <article class="card achievement-card">
+
+
+                        <div>
+
+                            <span class="achievement-year">2022</span>
+
+                            <h3>Certificate of Merit</h3>
+
+                            <p>
+                                Artificial Intelligence in Healthcare
+                                Workshop — IIT Kharagpur.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                    <article class="card achievement-card">
+
+
+                        <div>
+
+                            <span class="achievement-year">2024</span>
+
+                            <h3>Zonal Championship</h3>
+
+                            <p>Participation at IIT Delhi.</p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========================================
+             CERTIFICATIONS & WORKSHOPS
+        ========================================= -->
+
+        <section id="certifications" class="white-section">
+            <div class="container reveal">
+
+                <div class="section-heading">
+
+                    <span class="eyebrow">
+                        09 / Continuous Learning
+                    </span>
+
+                    <h2>Certifications & Workshops</h2>
+
+                </div>
+
+                <div class="grid-2">
+
+                    <article class="card">
+
+
+                        <h3>Professional Certifications</h3>
+
+                        <ul class="detail-list">
+
+                            <li>
+                                <i data-lucide="check-circle"></i>
+                                Cisco — Programming in C (April 2022)
+                            </li>
+
+                            <li>
+                                <i data-lucide="check-circle"></i>
+                                NPTEL — Basics of Biology (2023)
+                            </li>
+
+                            <li>
+                                <i data-lucide="check-circle"></i>
+                                NPTEL — Internet of Things, Elite (2023)
+                            </li>
+
+                            <li>
+                                <i data-lucide="check-circle"></i>
+                                Government of Tamil Nadu — Junior Grade
+                                English Typewriting with Distinction
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+                    <article class="card">
+
+
+                        <h3>Workshops & FDPs</h3>
+
+                        <ul class="detail-list">
+
+                            <li>
+                                <i data-lucide="check-circle"></i>
+                                Hands-on Medical Equipment Workshop —
+                                Atheenapandian Pvt. Ltd.
+                            </li>
+
+                            <li>
+                                <i data-lucide="check-circle"></i>
+                                AI & ML for Digital Healthcare — SRMIST
+                            </li>
+
+                            <li>
+                                <i data-lucide="check-circle"></i>
+                                Medical Device Innovation and
+                                Entrepreneurship — SSNCE
+                            </li>
+
+                            <li>
+                                <i data-lucide="check-circle"></i>
+                                Optimization Techniques Using
+                                MathWorks Tools — SSNCE
+                            </li>
+
+                            <li>
+                                <i data-lucide="check-circle"></i>
+                                Biomaterials and Nanomaterials in
+                                Biomedical and Clinical Applications —
+                                Dayananda Sagar College of Engineering
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========================================
+             CONFERENCES & LEADERSHIP
+        ========================================= -->
+
+        <section id="activities">
+            <div class="container reveal">
+
+                <div class="section-heading">
+
+                    <span class="eyebrow">
+                        10 / Beyond Academics
+                    </span>
+
+                    <h2>Conferences & Leadership</h2>
+
+                    <p>
+                        Engaging with research communities,
+                        innovation platforms and academic events.
+                    </p>
+
+                </div>
+
+                <div class="grid-2">
+
+                    <article class="card">
+
+
+                        <h3>Research Presentations</h3>
+
+                        <ul class="detail-list">
+
+                            <li>
+                                <i data-lucide="file-text"></i>
+                                ICOCS 2023 — NIT Karaikal
+                            </li>
+
+                            <li>
+                                <i data-lucide="file-text"></i>
+                                ICREAMER 2024 — Dhanalakshmi Srinivasan
+                                College of Engineering and Technology
+                            </li>
+
+                            <li>
+                                <i data-lucide="file-text"></i>
+                                ICRANN 2025 — Jawaharlal Nehru University,
+                                New Delhi
+                            </li>
+
+                            <li>
+                                <i data-lucide="file-text"></i>
+                                Non-Invasive Glucometer —
+                                TECHINQUISIT, IETE Students' Forum
+                            </li>
+
+                            <li>
+                                <i data-lucide="file-text"></i>
+                                Paper Presentation — IEI Student's Chapter
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+                    <article class="card">
+
+
+                        <h3>Leadership & Participation</h3>
+
+                        <ul class="detail-list">
+
+                            <li>
+                                <i data-lucide="users"></i>
+                                Publication Head — ICBSII 2026 Conference
+                            </li>
+
+                            <li>
+                                <i data-lucide="users"></i>
+                                Event Head — Inkvortex, Invente 2024, SSN
+                            </li>
+
+                            <li>
+                                <i data-lucide="users"></i>
+                                Intelligent Innovators Hackathon 2022 —
+                                Sri Eshwar College of Engineering
+                            </li>
+
+                            <li>
+                                <i data-lucide="users"></i>
+                                Innovators Day 2022 & 2025 — SMVEC
+                            </li>
+
+                            <li>
+                                <i data-lucide="users"></i>
+                                IDEATHON 2026 — New Prince Shri Bhavani
+                                College of Engineering
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========================================
+             LANGUAGES
+        ========================================= -->
+
+        <section id="languages" class="white-section">
+            <div class="container reveal">
+
+                <div class="section-heading">
+
+                    <span class="eyebrow">
+                        11 / Communication
+                    </span>
+
+                    <h2>Languages</h2>
+
+                </div>
+
+                <div class="grid-3">
+
+                    <article class="card">
+
+
+                        <h3>English</h3>
+
+                    </article>
+
+                    <article class="card">
+
+
+                        <h3>Tamil</h3>
+
+                    </article>
+
+                    <article class="card">
+
+
+                        <h3>Hindi</h3>
+
+                        <p>Basic reading and understanding</p>
+
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========================================
+             CONTACT SECTION
+        ========================================= -->
+
+        <section id="contact">
+            <div class="container reveal">
+
+                <div class="contact-box">
+
+                    <div>
+
+                        <span class="eyebrow">
+                            12 / Get in Touch
+                        </span>
+
+                        <h2>
+                            Let's Connect.<br>
+                            Let's Innovate.
+                        </h2>
+
+                        <p>
+                            Interested in biomedical research,
+                            healthcare innovation, academic
+                            collaborations or professional opportunities?
+                            I would love to connect.
+                        </p>
+
+                    </div>
+
+                    <div class="contact-links">
+
+                        <a
+                            href="mailto:nevedhaap@gmail.com"
+                            class="contact-link"
+                        >
+                            <i data-lucide="mail"></i>
+
+                            <div>
+                                <small>Email Address</small>
+                                <strong>nevedhaap@gmail.com</strong>
+                            </div>
+
+                        </a>
+
+                        <a
+                            href="https://www.linkedin.com/in/nevedhaa-p-549869215/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="contact-link"
+                        >
+                            <i data-lucide="linkedin"></i>
+
+                            <div>
+                                <small>Professional Network</small>
+                                <strong>Connect on LinkedIn</strong>
+                            </div>
+
+                        </a>
+
+                        <div class="contact-link">
+
+                            <i data-lucide="map-pin"></i>
+
+                            <div>
+                                <small>Location</small>
+                                <strong>Puducherry, India</strong>
+                            </div>
+
+                        </div>
+
+                        <a
+                            href="Nevedhaa P - Resume.pdf"
+                            download
+                            class="contact-link"
+                        >
+                            <i data-lucide="download"></i>
+
+                            <div>
+                                <small>Curriculum Vitae</small>
+                                <strong>Download Resume</strong>
+                            </div>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========================================
+         FOOTER
+    ========================================= -->
+
+    <footer>
+
+        <div class="container footer-content">
+
+            <p>
+                &copy; <span id="year">2026</span>
+                Nevedhaa P. All rights reserved.
+            </p>
+
+            <a href="#home" class="back-top">
+                Back to top
+                <i data-lucide="arrow-up"></i>
+            </a>
+
+        </div>
+
+    </footer>
+
+    <!-- ========================================
+         JAVASCRIPT
+    ========================================= -->
+
+    <script>
+
+        // Initialise Lucide icons
+
+        if (window.lucide) {
+            lucide.createIcons();
+        }
+
+        // Dynamic copyright year
+
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+        // Mobile navigation
+
+        const menuToggle =
+            document.getElementById("menuToggle");
+
+        const navLinks =
+            document.getElementById("navLinks");
+
+        function setMenu(open) {
+
+            navLinks.classList.toggle("open", open);
+
+            menuToggle.setAttribute(
+                "aria-expanded",
+                String(open)
+            );
+
+            menuToggle.innerHTML = open
+                ? '<i data-lucide="x"></i>'
+                : '<i data-lucide="menu"></i>';
+
+            if (window.lucide) {
+                lucide.createIcons();
+            }
+        }
+
+        menuToggle.addEventListener("click", () => {
+
+            setMenu(
+                !navLinks.classList.contains("open")
+            );
+
+        });
+
+        document.querySelectorAll(".nav-links a")
+            .forEach(link => {
+
+                link.addEventListener("click", () => {
+                    setMenu(false);
+                });
+
+            });
+
+        document.addEventListener("keydown", event => {
+
+            if (event.key === "Escape") {
+                setMenu(false);
+            }
+
+        });
+
+        // Scroll reveal animations
+
+        if ("IntersectionObserver" in window) {
+
+            document.documentElement.classList.add("js");
+
+            const observer = new IntersectionObserver(
+                entries => {
+
+                    entries.forEach(entry => {
+
+                        if (entry.isIntersecting) {
+
+                            entry.target.classList.add("visible");
+
+                            observer.unobserve(entry.target);
+
+                        }
+
+                    });
+
+                },
+                {
+                    threshold: 0.08
+                }
+            );
+
+            document.querySelectorAll(".reveal")
+                .forEach(element => {
+
+                    observer.observe(element);
+
+                });
+
+        }
+
+    </script>
+
+</body>
+</html>
