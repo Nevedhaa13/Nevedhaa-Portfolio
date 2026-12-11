@@ -587,7 +587,7 @@
 
         .education-grid {
             display: grid;
-            grid-template-columns: repeat(2, 1fr);
+            grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 20px;
         }
 
@@ -1170,12 +1170,13 @@
             grid-template-columns: repeat(3, minmax(0, 1fr));
         }
         .projects-grid {
-            grid-template-columns: repeat(4, minmax(0, 1fr));
+            grid-template-columns: repeat(3, minmax(0, 1fr));
         }
         .publication-list {
             grid-template-columns: repeat(3, minmax(0, 1fr));
         }
         @media (max-width: 1000px) {
+            .education-grid,
             .projects-grid,
             .publication-list,
             #research-interests .interest-list {
@@ -1183,6 +1184,7 @@
             }
         }
         @media (max-width: 700px) {
+            .education-grid,
             .projects-grid,
             .publication-list,
             #research-interests .interest-list {
@@ -1190,6 +1192,15 @@
             }
         }
 
+        .language-inline {
+            display: flex;
+            align-items: baseline;
+            flex-wrap: wrap;
+            column-gap: 8px;
+        }
+        .language-inline h3 {
+            margin-bottom: 0;
+        }
     </style>
 </head>
 
@@ -1252,22 +1263,14 @@
                             Nevedhaa <span>P.</span>
                         </h1>
 
-                        <h2 class="hero-role">
-                            Biomedical Engineer.<br>
-                            Medical Electronics Researcher.
-                        </h2>
+                        <h2 class="hero-role">Research Scholar | Biomedical Engineering</h2>
 
-                        <p class="hero-description">
-                            Exploring the intersection of engineering,
-                            medicine and technology to develop innovative
-                            healthcare solutions and advance biomedical
-                            research.
-                        </p>
+                        <p class="hero-description">MINDH Lab<br>Department of Biomedical Engineering<br>Indian Institute of Technology Hyderabad<br><br>Advancing biomedical research through the integration of artificial intelligence, physiological sensing and innovative healthcare technologies.</p>
 
                         <div class="hero-actions">
 
-                            <a href="#research" class="btn btn-primary">
-                                Explore My Research
+                            <a href="https://scholar.google.com/citations?hl=en&amp;user=DC-2-c4AAAAJ&amp;view_op=list_works&amp;gmla=AN_4Zu9h0LtWLkyvJaJR1u9rZ9Mc6ogZp9mvEhAWgE3RAFZijVrbnMG1libRxFJA2yi3mjsAUbSj2Xuu7aVuPnnF" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                                Google Scholar ID
                                 <i data-lucide="arrow-up-right"></i>
                             </a>
 
@@ -1306,7 +1309,7 @@
 
                 <div class="section-heading">
 
-                    <span class="eyebrow">01 / About Me</span>
+                    <span class="eyebrow">About Me</span>
 
                     <h2>
                         Driven by curiosity.<br>
@@ -1317,18 +1320,10 @@
 
                 <div class="about-text">
 
-                        <p>
-                            I am Nevedhaa P, with an academic background in Biomedical Engineering and Medical Electronics, currently
-                            pursuing Ph.D. in the Department of Biomedical Engineering at the Indian Institute of Technology (IIT) - Hyderabad.
-                            I hold an M.E. in Medical Electronics from Sri Sivasubramaniya Nadar College of Engineering, Chennai and B.Tech. in Biomedical
-                            Engineering from Sri Manakula Vinayagar Engineering College, Puducherry.  
-                        </p>
-
-                        <p>
-                            
-                        </p>
-
-                        <a href="#contact" class="btn btn-primary">
+                        <p>I am Nevedhaa P, a Biomedical Engineering researcher with an academic background in Biomedical Engineering and Medical Electronics. I am currently pursuing my Ph.D. in the Department of Biomedical Engineering at the Indian Institute of Technology Hyderabad (IIT Hyderabad).</p>
+<p>My research interests lie at the intersection of biomedical engineering, artificial intelligence and healthcare technology, with a focus on intelligent physiological signal analysis, wearable biomedical systems and AI-driven healthcare solutions.</p>
+<p>I am passionate about translating engineering innovations into practical healthcare applications through interdisciplinary research, intelligent algorithms and emerging biomedical technologies.</p>
+<a href="#contact" class="btn btn-primary">
                             Connect With Me
                             <i data-lucide="arrow-up-right"></i>
                         </a>
@@ -1342,35 +1337,28 @@
         <section id="research-interests" class="white-section">
             <div class="container reveal">
                 <div class="section-heading">
-                    <span class="eyebrow">02 / Research Interests</span>
-                    <h2>Research Interests</h2>
+                    <span class="eyebrow">Research Interests</span>
+                    <h2>Research Interests</h2><p>My research focuses on integrating biomedical engineering and artificial intelligence to develop intelligent, reliable and innovative healthcare solutions.</p>
                 </div>
                 <div class="interest-list">
+<div class="interest-item"><i data-lucide="brain-circuit"></i>AI-Driven Healthcare</div>
+<div class="interest-item"><i data-lucide="audio-waveform"></i>Biomedical Signal Processing</div>
+<div class="interest-item"><i data-lucide="scan"></i>AI in Medical Imaging</div>
+<div class="interest-item"><i data-lucide="activity"></i>Biomedical Instrumentation</div>
+<div class="interest-item"><i data-lucide="heart-pulse"></i>Wearable and Smart Healthcare Technologies</div>
+<div class="interest-item"><i data-lucide="cpu"></i>Medical Device Design and Development</div>
+<div class="interest-item"><i data-lucide="waves"></i>Multimodal Physiological Signal Analysis</div>
+<div class="interest-item"><i data-lucide="brain"></i>Explainable and Edge AI for Healthcare</div>
 
-                            <div class="interest-item">
-                                <i data-lucide="activity"></i>
-                                Biomedical Instrumentation
-                            </div>
+                            
 
-                            <div class="interest-item">
-                                <i data-lucide="audio-waveform"></i>
-                                Biosignal & Medical Image Processing
-                            </div>
+                            
 
-                            <div class="interest-item">
-                                <i data-lucide="bone"></i>
-                                Biomechanics
-                            </div>
+                            
 
-                            <div class="interest-item">
-                                <i data-lucide="scan"></i>
-                                Medical Imaging & Radiotherapy
-                            </div>
+                            
 
-                            <div class="interest-item">
-                                <i data-lucide="cpu"></i>
-                                Medical Device Design
-                            </div>
+                            
 
                         </div>
             </div>
@@ -1385,64 +1373,21 @@
 
                 <div class="section-heading">
 
-                    <span class="eyebrow">03 / Education</span>
+                    <span class="eyebrow">Education</span>
 
                     <h2>Academic Journey</h2>
 
-                    <p>
-                        Building a strong foundation in engineering,
-                        medical sciences and research.
-                    </p>
+                    <p>Building a strong foundation in engineering, medical sciences and interdisciplinary research.</p>
 
                 </div>
 
                 <div class="education-grid">
 
-                    <article class="card education-card">
+                    <article class="card education-card"><span class="date">2026 – Present</span><h3>Ph.D. in Biomedical Engineering</h3><p class="degree">Department of Biomedical Engineering</p><p>Indian Institute of Technology Hyderabad</p><div class="education-score"><strong>94.6%</strong><span>Up to first semester</span></div></article>
 
-                        <span class="date">2024 – 2026</span>
+                    <article class="card education-card"><span class="date">2024 – 2026</span><h3>M.E. in Medical Electronics</h3><p class="degree">Postgraduate Education</p><p>Sri Sivasubramaniya Nadar College of Engineering, Chennai</p><div class="education-score"><strong>91%</strong><span>Academic Score</span></div></article>
 
-
-                        <h3>M.E. Medical Electronics</h3>
-
-                        <p class="degree">
-                            Postgraduate Education
-                        </p>
-
-                        <p>
-                            Sri Sivasubramaniya Nadar College
-                            of Engineering
-                        </p>
-
-                        <div class="education-score">
-                            <strong>89%</strong>
-                            <span>Up to third semester</span>
-                        </div>
-
-                    </article>
-
-                    <article class="card education-card">
-
-                        <span class="date">2020 – 2024</span>
-
-
-                        <h3>B.Tech. Biomedical Engineering</h3>
-
-                        <p class="degree">
-                            Undergraduate Education
-                        </p>
-
-                        <p>
-                            Sri Manakula Vinayagar Engineering
-                            College, Puducherry
-                        </p>
-
-                        <div class="education-score">
-                            <strong>89%</strong>
-                            <span>Academic Score</span>
-                        </div>
-
-                    </article>
+                    <article class="card education-card"><span class="date">2020 – 2024</span><h3>B.Tech. in Biomedical Engineering</h3><p class="degree">Undergraduate Education</p><p>Sri Manakula Vinayagar Engineering College, Puducherry</p><div class="education-score"><strong>89%</strong><span>Academic Score</span></div></article>
 
                     
 
@@ -1463,152 +1408,26 @@
                 <div class="section-heading">
 
                     <span class="eyebrow">
-                        04 / Research & Innovation
+                        Research & Innovation
                     </span>
 
                     <h2>Featured Research Projects</h2>
 
-                    <p>
-                        Applying engineering principles to explore
-                        solutions for healthcare challenges.
-                    </p>
+                    <p>Applying engineering principles and artificial intelligence to address challenges in healthcare and biomedical technology.</p>
 
                 </div>
 
                 <div class="grid-2 projects-grid">
 
-                    <article class="card project-card">
+                    <article class="card project-card"><div class="project-visual"><span class="project-number">PROJECT 01</span></div><div class="project-body"><h3>LED-Based Phototherapy Device</h3><p>Developed an LED-based phototherapy device delivering wavelength-specific light for therapeutic applications, including psoriasis, eczema and chronic wound management.</p><div class="tags"><span class="tag">LED Phototherapy</span><span class="tag">Biomedical Device Development</span><span class="tag">Therapeutic Technology</span><span class="tag">Healthcare Innovation</span></div></div></article>
 
-                        <div class="project-visual">
-                            <span class="project-number">
-                                PROJECT 01
-                            </span>
-                        </div>
+                    <article class="card project-card"><div class="project-visual"><span class="project-number">PROJECT 02</span></div><div class="project-body"><h3>Life-Saving Wearable Device for Myocardial Infarction Prediction</h3><p>Designed a multimodal wearable healthcare system integrating NIR, ECG and SpO₂ sensors with AI-based cardiac risk assessment, physiological signal analysis and IoT-enabled alerts to support early identification of potential cardiac events.</p><div class="tags"><span class="tag">Artificial Intelligence</span><span class="tag">Multimodal Data Fusion</span><span class="tag">Cardiac Risk Prediction</span><span class="tag">Physiological Signal Processing</span><span class="tag">Explainable AI</span><span class="tag">IoT</span></div></div></article>
 
-                        <div class="project-body">
+                    <article class="card project-card"><div class="project-visual"><span class="project-number">PROJECT 03</span></div><div class="project-body"><h3>AI-Based Diagnostic System for Siddha Medicine</h3><p>Developed a biosensor-integrated diagnostic system using AI-based physiological pulse analysis and classification of Vata, Pitta and Kapha patterns, combining traditional Siddha assessment with computational analysis.</p><div class="tags"><span class="tag">AI-Based Classification</span><span class="tag">Biosignal Processing</span><span class="tag">Physiological Data Analysis</span><span class="tag">Intelligent Healthcare</span></div></div></article>
 
-                            <h3>Phototherapy Device Using LED</h3>
+                    <article class="card project-card"><div class="project-visual"><span class="project-number">PROJECT 04</span></div><div class="project-body"><h3>Skin-Friendly Wearable Dry Electrode for Continuous ECG Monitoring</h3><p>Developed and experimentally evaluated flexible, biocompatible 2D-material-based dry electrodes for ECG, EMG and EOG acquisition. Evaluated their signal quality and performance against commercial Ag/AgCl electrodes for wearable physiological monitoring.</p><div class="tags"><span class="tag">Wearable Technology</span><span class="tag">Biomedical Signal Acquisition</span><span class="tag">Dry Electrode Development</span><span class="tag">2D Materials</span><span class="tag">Biosignal Quality</span></div></div></article>
 
-                            <p>
-                                Development of an LED-based phototherapy
-                                device exploring specified wavelengths
-                                of light for therapeutic applications
-                                involving psoriasis, eczema and
-                                chronic wounds.
-                            </p>
-
-                            <div class="tags">
-                                <span class="tag">Phototherapy</span>
-                                <span class="tag">Medical Electronics</span>
-                                <span class="tag">Device Design</span>
-                            </div>
-
-                        </div>
-
-                    </article>
-
-                    <article class="card project-card">
-
-                        <div class="project-visual">
-
-                            <span class="project-number">
-                                PROJECT 02
-                            </span>
-
-                        </div>
-
-                        <div class="project-body">
-
-                            <h3>
-                                Life-Saving Wearable Device to
-                                Predict Myocardial Infarction
-                            </h3>
-
-                            <p>
-                                A wearable research concept combining
-                                NIR, ECG and SpO2 sensing with machine
-                                learning and IoT-based alerts to explore
-                                early detection of cardiac risk.
-                            </p>
-
-                            <div class="tags">
-                                <span class="tag">Wearable Technology</span>
-                                <span class="tag">Machine Learning</span>
-                                <span class="tag">IoT</span>
-                                <span class="tag">ECG</span>
-                            </div>
-
-                        </div>
-
-                    </article>
-
-                    <article class="card project-card">
-
-                        <div class="project-visual">
-
-                            <span class="project-number">
-                                PROJECT 03
-                            </span>
-
-                        </div>
-
-                        <div class="project-body">
-
-                            <h3>
-                                A Diagnostic System for Siddha Medicine
-                            </h3>
-
-                            <p>
-                                A biosensor and machine learning-based
-                                research system designed to analyse
-                                Vata, Pitta and Kapha pulses, exploring
-                                real-time visualisation and classification
-                                to complement traditional Siddha diagnosis.
-                            </p>
-
-                            <div class="tags">
-                                <span class="tag">Biosensors</span>
-                                <span class="tag">Machine Learning</span>
-                                <span class="tag">Diagnostic Research</span>
-                            </div>
-
-                        </div>
-
-                    </article>
-
-                    <article class="card project-card">
-
-                        <div class="project-visual">
-
-                            <span class="project-number">
-                                PROJECT 04
-                            </span>
-
-                        </div>
-
-                        <div class="project-body">
-
-                            <h3>
-                                Skin-Friendly Wearable Dry Electrode
-                                for Continuous ECG Monitoring
-                            </h3>
-
-                            <p>
-                                Development of flexible MoSe2/PVA-based
-                                dry electrodes for continuous biosignal
-                                acquisition, investigating skin
-                                compatibility and signal quality.
-                            </p>
-
-                            <div class="tags">
-                                <span class="tag">Biomaterials</span>
-                                <span class="tag">Dry Electrodes</span>
-                                <span class="tag">Biosignal Processing</span>
-                            </div>
-
-                        </div>
-
-                    </article>
+                    <article class="card project-card"><div class="project-visual"><span class="project-number">PROJECT 05</span></div><div class="project-body"><h3>AI-Enabled Wearable Dry Electrode Systems for Multimodal Physiological Signal Acquisition and Analysis (2026–Present)</h3><span class="date">Ongoing Ph.D. Research</span><p>Ongoing doctoral research focused on developing skin-compatible wearable dry-electrode systems for acquiring ECG, EMG, EEG, EDA and facial EMG signals, integrating AI-driven approaches for physiological signal processing, intelligent pattern recognition and multimodal data analysis.</p><div class="tags"><span class="tag">Artificial Intelligence</span><span class="tag">Multimodal Physiological Signals</span><span class="tag">Edge AI</span><span class="tag">Explainable AI</span><span class="tag">Wearable Sensing</span><span class="tag">Biomedical Signal Processing</span></div></div></article>
 
                 </div>
 
@@ -1625,81 +1444,22 @@
                 <div class="section-heading">
 
                     <span class="eyebrow">
-                        05 / Scholarly Contributions
+                        Scholarly Contributions
                     </span>
 
                     <h2>Research Publications</h2>
 
-                    <p>
-                        Contributions to biomedical engineering
-                        and healthcare technology research.
-                    </p>
+                    <p>Contributions to biomedical engineering, wearable healthcare technologies and innovative medical device research.</p>
 
                 </div>
 
                 <div class="publication-list">
 
-                    <article class="publication">
+                    <article class="publication"><div class="publication-content"><h3>Non-Invasive Phototherapy Device Using LED for Psoriasis, Eczema and Wound Healing</h3><p>Springer · 2025</p><span class="publication-status published">Published</span></div></article>
 
+                    <article class="publication"><div class="publication-content"><h3>Life-Saving Wearable Device to Predict Myocardial Infarction</h3><p>Bentham Science Publishers</p><span class="publication-status pending">Yet to be Published</span></div></article>
 
-                        <div class="publication-content">
-
-                            <h3>
-                                Non-Invasive Phototherapy Device
-                                Using LED for Psoriasis, Eczema
-                                and Wound Healing
-                            </h3>
-
-                            <p>Springer · 2025</p>
-
-                            <span class="publication-status published">
-                                Published
-                            </span>
-
-                        </div>
-
-                    </article>
-
-                    <article class="publication">
-
-
-                        <div class="publication-content">
-
-                            <h3>
-                                Life-Saving Wearable Device to
-                                Predict Myocardial Infarction
-                            </h3>
-
-                            <p>Bentham Science Publisher</p>
-
-                            <span class="publication-status pending">
-                                Yet to Publish
-                            </span>
-
-                        </div>
-
-                    </article>
-
-                    <article class="publication">
-
-
-                        <div class="publication-content">
-
-                            <h3>
-                                Development of MoSe2/PVA Based
-                                Wearable Dry Electrodes for
-                                Continuous ECG Monitoring
-                            </h3>
-
-                            <p>ICRANN 2025</p>
-
-                            <span class="publication-status pending">
-                                Yet to Publish
-                            </span>
-
-                        </div>
-
-                    </article>
+                    <article class="publication"><div class="publication-content"><h3>Skin Friendly Copper/Carboxymethylcellulose based Wearable Gel Free Electrodes for Continuous ECG Monitoring</h3><span class="publication-status pending">Yet to be Published</span></div></article>
 
                 </div>
 
@@ -1716,51 +1476,44 @@
                 <div class="section-heading">
 
                     <span class="eyebrow">
-                        06 / Technical Expertise
+                        Technical Expertise
                     </span>
 
                     <h2>Skills & Technologies</h2>
 
-                    <p>
-                        Programming and engineering tools supporting
-                        my technical and research work.
-                    </p>
+                    <p>Technical competencies supporting biomedical research, intelligent healthcare development and experimental investigations.</p>
 
                 </div>
 
                 <div class="skills-grid">
 
-                    <article class="card skill-card">
+                    <article class="card skill-card"><h3>Python</h3><p>Programming &amp; Computational Tools</p></article>
 
+                    <article class="card skill-card"><h3>MATLAB</h3><p>Programming &amp; Computational Tools</p></article>
 
-                        <h3>Python</h3>
-                        <p>Programming</p>
+                    <article class="card skill-card"><h3>LabVIEW</h3><p>Programming &amp; Computational Tools</p></article>
 
-                    </article>
+                    <article class="card skill-card"><h3>AI/ML-Based Classification</h3><p>Artificial Intelligence &amp; Signal Analysis</p></article>
 
-                    <article class="card skill-card">
+                    <article class="card skill-card"><h3>Biomedical Signal Processing</h3><p>Artificial Intelligence &amp; Signal Analysis</p></article>
 
+                    <article class="card skill-card"><h3>ECG Signal Analysis</h3><p>Artificial Intelligence &amp; Signal Analysis</p></article>
 
-                        <h3>Java</h3>
-                        <p>Programming</p>
+                    <article class="card skill-card"><h3>Physiological Data Analysis</h3><p>Artificial Intelligence &amp; Signal Analysis</p></article>
 
-                    </article>
+                    <article class="card skill-card"><h3>Explainable AI</h3><p>Artificial Intelligence &amp; Signal Analysis</p></article>
 
-                    <article class="card skill-card">
+                    <article class="card skill-card"><h3>Biomedical Instrumentation</h3><p>Biomedical Engineering</p></article>
 
+                    <article class="card skill-card"><h3>Medical Device Design and Development</h3><p>Biomedical Engineering</p></article>
 
-                        <h3>MATLAB</h3>
-                        <p>Engineering Computing</p>
+                    <article class="card skill-card"><h3>Wearable Sensor Systems</h3><p>Biomedical Engineering</p></article>
 
-                    </article>
+                    <article class="card skill-card"><h3>Electrode Fabrication</h3><p>Biomedical Engineering</p></article>
 
-                    <article class="card skill-card">
+                    <article class="card skill-card"><h3>Materials Characterization</h3><p>Biomedical Engineering</p></article>
 
-
-                        <h3>LabVIEW</h3>
-                        <p>Virtual Instrumentation</p>
-
-                    </article>
+                    <article class="card skill-card"><h3>Physiological Signal Acquisition</h3><p>Biomedical Engineering</p></article>
 
                 </div>
 
@@ -1777,15 +1530,12 @@
                 <div class="section-heading">
 
                     <span class="eyebrow">
-                        07 / Practical Exposure
+                        Practical Exposure
                     </span>
 
                     <h2>Internships & Clinical Experience</h2>
 
-                    <p>
-                        Bridging academic knowledge with practical
-                        healthcare and technology environments.
-                    </p>
+                    <p>Bridging academic knowledge with practical healthcare, clinical environments and emerging technologies.</p>
 
                 </div>
 
@@ -1842,7 +1592,7 @@
 
                         <h3>Clinical Immersion</h3>
 
-                        <p>SVMCH & RC</p>
+                        <p>Sri Venkateshwaraa Medical College Hospital &amp; Research Centre</p>
 
                     </article>
 
@@ -1860,7 +1610,7 @@
 
                 <div class="section-heading">
 
-                    <span class="eyebrow">08 / Recognition</span>
+                    <span class="eyebrow">Recognition</span>
 
                     <h2>Honours & Achievements</h2>
 
@@ -1873,107 +1623,17 @@
 
                 <div class="grid-2">
 
-                    <article class="card achievement-card">
+                    <article class="card achievement-card"><div><span class="achievement-year">2025</span><h3>First Prize – Healthathon 2.0</h3><p>SRM Institute of Science and Technology (SRMIST) — Project: Skin-Friendly Wearable Dry Electrode for Continuous ECG Monitoring.</p></div></article>
 
+                    <article class="card achievement-card"><div><span class="achievement-year">2025</span><h3>Second Prize – Innovators Day</h3><p>Sri Manakula Vinayagar Engineering College (SMVEC) — Project: AI-Based Diagnostic System for Siddha Medicine.</p></div></article>
 
-                        <div>
+                    <article class="card achievement-card"><div><span class="achievement-year">2024</span><h3>Zonal Championship</h3><p>Participation at IIT Delhi.</p></div></article>
 
-                            <span class="achievement-year">2025</span>
+                    <article class="card achievement-card"><div><span class="achievement-year">2023</span><h3>First Prize – EVENTIMA</h3><p>IEI Student&#x27;s Chapter.</p></div></article>
 
-                            <h3>First Prize – Healthathon 2.0</h3>
+                    <article class="card achievement-card"><div><span class="achievement-year">2022</span><h3>First Prize – Innovation Contest</h3><p>Confederation of Indian Industry (CII), Puducherry. Project: Phototherapy Device Using LED.</p></div></article>
 
-                            <p>
-                                SRMIST — Skin-Friendly Wearable Dry
-                                Electrode for Continuous ECG Monitoring.
-                            </p>
-
-                        </div>
-
-                    </article>
-
-                    <article class="card achievement-card">
-
-
-                        <div>
-
-                            <span class="achievement-year">2025</span>
-
-                            <h3>Second Prize – Innovators Day</h3>
-
-                            <p>
-                                SSNCE — A Diagnostic System for
-                                Siddha Medicine.
-                            </p>
-
-                        </div>
-
-                    </article>
-
-                    <article class="card achievement-card">
-
-
-                        <div>
-
-                            <span class="achievement-year">2023</span>
-
-                            <h3>First Prize – EVENTIMA</h3>
-
-                            <p>IEI Student's Chapter.</p>
-
-                        </div>
-
-                    </article>
-
-                    <article class="card achievement-card">
-
-
-                        <div>
-
-                            <span class="achievement-year">2022</span>
-
-                            <h3>First Prize – Innovation Contest</h3>
-
-                            <p>
-                                CII Puducherry — Phototherapy
-                                Device Using LED.
-                            </p>
-
-                        </div>
-
-                    </article>
-
-                    <article class="card achievement-card">
-
-
-                        <div>
-
-                            <span class="achievement-year">2022</span>
-
-                            <h3>Certificate of Merit</h3>
-
-                            <p>
-                                Artificial Intelligence in Healthcare
-                                Workshop — IIT Kharagpur.
-                            </p>
-
-                        </div>
-
-                    </article>
-
-                    <article class="card achievement-card">
-
-
-                        <div>
-
-                            <span class="achievement-year">2024</span>
-
-                            <h3>Zonal Championship</h3>
-
-                            <p>Participation at IIT Delhi.</p>
-
-                        </div>
-
-                    </article>
+                    <article class="card achievement-card"><div><span class="achievement-year">2022</span><h3>Certificate of Merit</h3><p>Artificial Intelligence in Healthcare Workshop – IIT Kharagpur.</p></div></article>
 
                 </div>
 
@@ -1990,10 +1650,10 @@
                 <div class="section-heading">
 
                     <span class="eyebrow">
-                        09 / Continuous Learning
+                        Continuous Learning
                     </span>
 
-                    <h2>Certifications & Workshops</h2>
+                    <h2>Certifications & Workshops</h2><p>Continuous learning through technical certifications, professional development programmes and interdisciplinary workshops.</p>
 
                 </div>
 
@@ -2034,7 +1694,7 @@
                     <article class="card">
 
 
-                        <h3>Workshops & FDPs</h3>
+                        <h3>Workshops &amp; Faculty Development Programmes</h3>
 
                         <ul class="detail-list">
 
@@ -2087,15 +1747,12 @@
                 <div class="section-heading">
 
                     <span class="eyebrow">
-                        10 / Beyond Academics
+                        Beyond Academics
                     </span>
 
                     <h2>Conferences & Leadership</h2>
 
-                    <p>
-                        Engaging with research communities,
-                        innovation platforms and academic events.
-                    </p>
+                    <p>Engaging with research communities and presenting innovative ideas through academic conferences and technical platforms.</p>
 
                 </div>
 
@@ -2193,7 +1850,7 @@
                 <div class="section-heading">
 
                     <span class="eyebrow">
-                        11 / Communication
+                        Communication
                     </span>
 
                     <h2>Languages</h2>
@@ -2219,9 +1876,10 @@
                     <article class="card">
 
 
-                        <h3>Hindi</h3>
-
-                        <p>Basic reading and understanding</p>
+                        <div class="language-inline">
+                            <h3>Hindi</h3>
+                            <p>Basic Reading and Understanding</p>
+                        </div>
 
                     </article>
 
@@ -2242,7 +1900,7 @@
                     <div>
 
                         <span class="eyebrow">
-                            12 / Get in Touch
+                            Get in Touch
                         </span>
 
                         <h2>
@@ -2250,12 +1908,7 @@
                             Let's Innovate.
                         </h2>
 
-                        <p>
-                            Interested in biomedical research,
-                            healthcare innovation, academic
-                            collaborations or professional opportunities?
-                            I would love to connect.
-                        </p>
+                        <p>Interested in biomedical research, artificial intelligence, healthcare innovation, academic collaborations or professional opportunities? I would love to connect and explore possibilities for meaningful research collaborations.</p>
 
                     </div>
 
@@ -2280,7 +1933,7 @@
                             rel="noopener noreferrer"
                             class="contact-link"
                         >
-                            <i data-lucide="linkedin"></i>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96C2 21.32 2.69 22 3.55 22h16.9c.86 0 1.55-.68 1.55-1.52V3.52C22 2.68 21.31 2 20.45 2zM8 19H5V9h3v10zM6.5 7.7a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5zM19 19h-3v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V19h-3V9h2.88v1.37h.04a3.15 3.15 0 0 1 2.84-1.56C18.29 8.81 19 10.8 19 13.39V19z"/></svg>
 
                             <div>
                                 <small>Professional Network</small>
@@ -2295,7 +1948,7 @@
 
                             <div>
                                 <small>Location</small>
-                                <strong>Puducherry, India</strong>
+                                <strong>Hyderabad, India</strong>
                             </div>
 
                         </div>
